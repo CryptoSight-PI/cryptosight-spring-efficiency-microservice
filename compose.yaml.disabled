@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: 'mysql:latest'
+    environment:
+      - 'MYSQL_DATABASE=mydatabase'
+      - 'MYSQL_PASSWORD=secret'
+      - 'MYSQL_ROOT_PASSWORD=verysecret'
+      - 'MYSQL_USER=myuser'
+    ports:
+      - '3306'
+
+# NOTE: This compose file has been disabled (renamed to compose.yaml.disabled) to
+# prevent Spring Boot Development-time Docker Compose support from automatically
+# starting containers when running the application from the IDE. If you need to
+# re-enable it, rename this file back to compose.yaml.

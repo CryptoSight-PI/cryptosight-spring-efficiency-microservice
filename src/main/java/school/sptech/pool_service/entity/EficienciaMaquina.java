@@ -11,7 +11,7 @@ import java.util.EnumMap;
 public class EficienciaMaquina {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     private Long id_maquina;
@@ -30,6 +30,9 @@ public class EficienciaMaquina {
         this.shares_rejeitados = shares_rejeitados;
         this.shares_stale = shares_stale;
         this.timestamp_medicao = LocalDateTime.now();
+    }
+
+    public EficienciaMaquina() {
     }
 
     public Long getId_maquina() {
